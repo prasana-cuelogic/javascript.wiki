@@ -1,4 +1,4 @@
-* Home
+* [Home](http://home.com)
   * Team
   * Owner
 * About us
